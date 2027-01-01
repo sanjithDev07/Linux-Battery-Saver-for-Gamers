@@ -58,9 +58,10 @@ The second command turns off Ubuntu's own power profile service, which conflicts
 sudo reboot
 ```
 
-### 5. Adjust the hardware settings
+### 5. Adjust the hardware settings 
+  (Tiny optimization!)
 
-- Press **Fn + Q** until the power LED turns **blue** (Quiet mode on Lenovo LOQ).
+- Press **Fn + Q** until the power LED turns **blue** (Quiet mode on Lenovo LOQ  *other brands uses different commands so check your manual).
 - On battery, set the refresh rate to **60 Hz** in **Settings → Displays**.
 - Use the laptop on a hard, flat surface.
 

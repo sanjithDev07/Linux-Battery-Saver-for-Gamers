@@ -11,7 +11,7 @@ Cool down an idle gaming laptop and make its battery last longer.
 | Unplugged | Before | After |
 | :--- | :--- | :--- |
 | Power draw | 31.13 W | **13.75 W** |
-| Idle CPU temperature | Uncomfortable on the lap | **42–52 °C** |
+| Idle CPU temperature | Uncomfortable while handling | **42–52 °C** |
 | NVIDIA GPU | Awake | **Suspended** |
 
 ## Why it happens

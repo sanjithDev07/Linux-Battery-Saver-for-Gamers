@@ -6,7 +6,7 @@ Reduce battery drain and idle heat in Ubuntu on dual-boot gaming laptops used fo
 
 Cool down an idle gaming laptop and make its battery last longer.
 
-**Tested on:** Lenovo LOQ 15IAX9 (Intel HX CPU, NVIDIA RTX 3050)
+**Tested on:** Lenovo LOQ 15IAX9 (Intel HX Processor, NVIDIA RTX series GPU)
 
 | Unplugged | Before | After |
 | :--- | :--- | :--- |

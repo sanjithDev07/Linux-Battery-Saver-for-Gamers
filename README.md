@@ -43,6 +43,7 @@ echo 'ACTION=="add", SUBSYSTEM=="pci", ATTR{vendor}=="0x10de", ATTR{power/contro
 ### 3. Manage CPU speed with auto-cpufreq
 
 It saves power on battery and allows more performance when plugged in.
+(auto-cpufreq is github repo,user must clone it before making any further work).
 
 ```bash
 sudo snap install auto-cpufreq
